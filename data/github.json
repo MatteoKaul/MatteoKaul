@@ -1,7 +1,7 @@
 {
  "login": "MatteoKaul",
  "repo": "MatteoKaul/MatteoKaul",
- "fetchedAt": "2026-12-05T12:02:13.913Z",
+ "fetchedAt": "2026-12-06T11:59:29.408Z",
  "followers": 1,
  "recentFollowers": [
   {
@@ -15,17 +15,8 @@
   "recent": []
  },
  "calendar": {
-  "total": 1270,
+  "total": 1274,
   "weeks": [
-   [
-    0,
-    0,
-    1,
-    1,
-    0,
-    0,
-    0
-   ],
    [
     0,
     1,
@@ -492,7 +483,10 @@
     2,
     1,
     1,
-    0
+    1
+   ],
+   [
+    1
    ]
   ]
  },
@@ -503,7 +497,7 @@
    "url": "https://github.com/MatteoKaul/MatteoKaul",
    "fork": false,
    "stars": 0,
-   "pushedAt": "2026-12-04T04:22:59Z",
+   "pushedAt": "2026-12-05T12:02:15Z",
    "language": "JavaScript",
    "languages": {
     "JavaScript": 187431
