@@ -1,7 +1,7 @@
 {
  "login": "MatteoKaul",
  "repo": "MatteoKaul/MatteoKaul",
- "fetchedAt": "2026-12-11T19:40:18.140Z",
+ "fetchedAt": "2026-12-12T18:20:36.680Z",
  "followers": 1,
  "recentFollowers": [
   {
@@ -15,7 +15,7 @@
   "recent": []
  },
  "calendar": {
-  "total": 1266,
+  "total": 1271,
   "weeks": [
    [
     0,
@@ -491,18 +491,38 @@
     1,
     1,
     1,
-    1
+    1,
+    0
    ]
   ]
  },
  "repos": [
+  {
+   "name": "profile-matrix-config",
+   "description": null,
+   "url": "https://github.com/MatteoKaul/profile-matrix-config",
+   "fork": false,
+   "stars": 0,
+   "pushedAt": "2026-12-11T21:41:18Z",
+   "language": "JavaScript",
+   "languages": {
+    "JavaScript": 254734,
+    "CSS": 15529,
+    "HTML": 3522
+   },
+   "release": {
+    "tag": "v1.7.0",
+    "url": "https://github.com/MatteoKaul/profile-matrix-config/releases/tag/v1.7.0",
+    "date": "2026-11-11"
+   }
+  },
   {
    "name": "MatteoKaul",
    "description": "repo to customize my profile",
    "url": "https://github.com/MatteoKaul/MatteoKaul",
    "fork": false,
    "stars": 0,
-   "pushedAt": "2026-12-10T18:20:47Z",
+   "pushedAt": "2026-12-11T19:40:19Z",
    "language": "JavaScript",
    "languages": {
     "JavaScript": 187431
@@ -519,25 +539,6 @@
    "language": "",
    "languages": {},
    "release": null
-  },
-  {
-   "name": "profile-matrix-config",
-   "description": null,
-   "url": "https://github.com/MatteoKaul/profile-matrix-config",
-   "fork": false,
-   "stars": 0,
-   "pushedAt": "2026-11-11T08:58:33Z",
-   "language": "JavaScript",
-   "languages": {
-    "JavaScript": 254734,
-    "CSS": 15529,
-    "HTML": 3522
-   },
-   "release": {
-    "tag": "v1.7.0",
-    "url": "https://github.com/MatteoKaul/profile-matrix-config/releases/tag/v1.7.0",
-    "date": "2026-11-11"
-   }
   },
   {
    "name": "profile-matrix",
