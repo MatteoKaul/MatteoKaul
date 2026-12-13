@@ -1,7 +1,7 @@
 {
  "login": "MatteoKaul",
  "repo": "MatteoKaul/MatteoKaul",
- "fetchedAt": "2026-12-12T18:20:36.680Z",
+ "fetchedAt": "2026-12-13T17:51:18.339Z",
  "followers": 1,
  "recentFollowers": [
   {
@@ -17,15 +17,6 @@
  "calendar": {
   "total": 1271,
   "weeks": [
-   [
-    0,
-    1,
-    1,
-    0,
-    0,
-    0,
-    0
-   ],
    [
     0,
     1,
@@ -493,10 +484,26 @@
     1,
     1,
     0
+   ],
+   [
+    0
    ]
   ]
  },
  "repos": [
+  {
+   "name": "MatteoKaul",
+   "description": "repo to customize my profile",
+   "url": "https://github.com/MatteoKaul/MatteoKaul",
+   "fork": false,
+   "stars": 0,
+   "pushedAt": "2026-12-12T18:20:38Z",
+   "language": "JavaScript",
+   "languages": {
+    "JavaScript": 187431
+   },
+   "release": null
+  },
   {
    "name": "profile-matrix-config",
    "description": null,
@@ -515,19 +522,6 @@
     "url": "https://github.com/MatteoKaul/profile-matrix-config/releases/tag/v1.7.0",
     "date": "2026-11-11"
    }
-  },
-  {
-   "name": "MatteoKaul",
-   "description": "repo to customize my profile",
-   "url": "https://github.com/MatteoKaul/MatteoKaul",
-   "fork": false,
-   "stars": 0,
-   "pushedAt": "2026-12-11T19:40:19Z",
-   "language": "JavaScript",
-   "languages": {
-    "JavaScript": 187431
-   },
-   "release": null
   },
   {
    "name": "ai-declaration",
